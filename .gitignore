@@ -1,0 +1,16 @@
+# Trained models and checkpoints (too large for GitHub)
+pythia-*/
+ettin-*/
+bert-*/
+checkpoint-*/
+tmp_eval/
+*.safetensors
+*.bin
+
+# Duplicate of chat/main.ipynb
+/main.ipynb
+
+# System / editor
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
